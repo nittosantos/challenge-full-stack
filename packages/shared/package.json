@@ -1,0 +1,14 @@
+{
+  "name": "@full-stack-challenge/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tipos e utilitários compartilhados entre backend e frontend",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'Configure o script build do shared'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
